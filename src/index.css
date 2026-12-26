@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* SAATHI 365 Brand Palette */
+  --color-saathi-primary: #102A43;
+  --color-saathi-secondary: #167D78;
+  --color-saathi-accent: #D9EEE8;
+  --color-saathi-background: #F5F7F8;
+  --color-saathi-white: #FFFFFF;
+
+  /* Typography */
+  --font-sans: "Inter", "Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Manrope", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  background-color: var(--color-saathi-background);
+  color: var(--color-saathi-primary);
+  font-family: var(--font-sans);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-saathi-background);
+  color: var(--color-saathi-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
